@@ -17,15 +17,18 @@
 
 
 # 👍 AnaLog-In's Contents
+
 - **Make the game space / participation**
 
 <img src="https://user-images.githubusercontent.com/32668233/32217897-b4074126-be6c-11e7-91f9-b6e750335b96.png" width="10%">  The game space is created and up to 4 users can participate.
 
 
 
+
 - **Create creative games that users want can be played**
 
 <img src="https://user-images.githubusercontent.com/32668233/32217902-b7df8452-be6c-11e7-8792-90812ded4261.png" width="10%"> You can design your game as you like and play with multiple users at the same time.
+
 
 
 - **Major function** 
@@ -35,7 +38,7 @@
  covering an image on a block
 
 
-- Notification Window
+- **Notification Window**
 <img src="https://user-images.githubusercontent.com/32668233/32217918-c0fe5fae-be6c-11e7-87ca-d4f1a2b2b730.png" width="10%"> 
 
 

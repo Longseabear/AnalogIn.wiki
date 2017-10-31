@@ -1,5 +1,7 @@
-**Welcome to the AnalogIn wiki!**
+![](https://github.com/Hyeonsun/Dynamic-Programming/blob/master/KakaoTalk_20171031_164936840.png?raw=true)
 
+
+**Welcome to the AnalogIn wiki!**
 
 
 👍 Main Goal
@@ -8,3 +10,6 @@
 
 
 👍 Key features
+- 
+
+👍 

@@ -15,7 +15,7 @@
     - To implement analog sensitivity using digital property.
 
 
-
+---
 # 👍 AnaLog-In's Contents
 
 - **Make the game space / participation**
@@ -47,7 +47,7 @@
 
     Window for notifying game rules or notifications
 
-
+---
 # 👍 Required Technology
 **1. Application**
 > Development of game platform environment using Java Swing.
@@ -60,17 +60,17 @@
 
 **4. Voice Chatting**
 > We use voice chat technology for more interactive gameplay
-
+---
 # 👍 Advantages
 - Having Fun with same Game
 - can play applying rule of flexibility by users
 - Through easy, Intuitive making tool There are lots of uses
+---
 # 👍 Members Information
 
-<img src="https://user-images.githubusercontent.com/32668233/32219219-ce5d735c-be70-11e7-90e5-cfc071b5880e.png" width="80%">
-
+<img src="https://user-images.githubusercontent.com/32668233/32219219-ce5d735c-be70-11e7-90e5-cfc071b5880e.png" width="100%">
+---
 # 👍 Time Schedule
-<img src="https://user-images.githubusercontent.com/32668233/32219290-0bbbce24-be71-11e7-954b-f7d285e18e04.JPG" width="50%">
+<img src="https://user-images.githubusercontent.com/32668233/32219290-0bbbce24-be71-11e7-954b-f7d285e18e04.JPG" width="40%">
 
-
-<img src="https://user-images.githubusercontent.com/32668233/32219297-100f2bf6-be71-11e7-874c-170f00e80be0.JPG" width="50%">
+<img src="https://user-images.githubusercontent.com/32668233/32219297-100f2bf6-be71-11e7-874c-170f00e80be0.JPG" width="40%">

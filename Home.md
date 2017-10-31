@@ -21,11 +21,14 @@
 # 👍 Contents
 
 # 👍 Required Technology
-- Server-Client Synchronization 
-- Using Turn-Timer Synchronization
+- Application
+  Development of game platform environment using Java Swing.
+- Turn-Timer Synchronization
+  Synchronization is an important issue in real-time games. Therefore, we use turn-timer (mainly used in StarCraft) method.
 - Using P2P, exchange Image.
+  The user who enters the room must download the map of the game created by the master. This process consists of p2p.
 - Voice Chatting 
-
+  We use voice chat technology for more interactive gameplay
 # 👍 Advantages
 - Having Fun with same Game
 - can play applying rule of flexibility by users

@@ -71,7 +71,7 @@
 ---
 # 👍 Members Information
 
-<img src="https://user-images.githubusercontent.com/32668233/32220114-ddae6a3e-be73-11e7-9e1b-4c9127154ba5.JPG" width="100%">
+<img src="https://user-images.githubusercontent.com/32668233/32220114-ddae6a3e-be73-11e7-9e1b-4c9127154ba5.JPG" width="110%">
 
 ---
 

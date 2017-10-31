@@ -48,7 +48,7 @@
 - **Notification Window**
 <img src="https://user-images.githubusercontent.com/32668233/32217918-c0fe5fae-be6c-11e7-87ca-d4f1a2b2b730.png" width="10%"> 
 
-    Notify windows for notifying users of game rules and various notifications
+    Notification windows for informing users of game rules and various notifications
 
 ---
 # 👍 Required Technology

@@ -1,1 +1,10 @@
-Welcome to the AnalogIn wiki!
+**Welcome to the AnalogIn wiki!**
+
+
+
+👍 Main Goal
+- AnalogIn is platform for connecting digital and analog.
+- To implement analog sensitivity using digital property.
+
+
+👍 Key features

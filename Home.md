@@ -22,7 +22,7 @@
 
 # 👍 Required Technology
 **1. Application**
-> Development of game platform environment using Java Swing.<
+< Development of game platform environment using Java Swing.>
 **2. Turn-Timer Synchronization**
 > Synchronization is an important issue in real-time games. Therefore, we use turn-timer (mainly used in StarCraft) method.
 **3. Using P2P, exchange Image.**

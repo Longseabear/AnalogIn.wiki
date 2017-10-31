@@ -20,7 +20,7 @@
 
 - **Make the game space / participation**
 
-<img src="https://user-images.githubusercontent.com/32668233/32217897-b4074126-be6c-11e7-91f9-b6e750335b96.png" width="10%"> 
+<img src="https://user-images.githubusercontent.com/32668233/32217897-b4074126-be6c-11e7-91f9-b6e750335b96.png" width="10%">
 
     The game space is created and up to 4 users can participate.
 
@@ -67,4 +67,10 @@
 - Through easy, Intuitive making tool There are lots of uses
 # 👍 Members Information
 
+<img src="https://user-images.githubusercontent.com/32668233/32219219-ce5d735c-be70-11e7-90e5-cfc071b5880e.png" width="80%">
+
 # 👍 Time Schedule
+<img src="https://user-images.githubusercontent.com/32668233/32219290-0bbbce24-be71-11e7-954b-f7d285e18e04.JPG" width="50%">
+
+
+<img src="https://user-images.githubusercontent.com/32668233/32219297-100f2bf6-be71-11e7-874c-170f00e80be0.JPG" width="50%">

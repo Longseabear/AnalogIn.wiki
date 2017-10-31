@@ -1,3 +1,4 @@
+
 ![](https://github.com/Hyeonsun/Dynamic-Programming/blob/master/KakaoTalk_20171031_164936840.png?raw=true)
 
 
@@ -20,6 +21,10 @@
 # 👍 Contents
 
 # 👍 Required Technology
+- Server-Client Synchronization 
+- Using Turn-Timer Synchronization
+- Using P2P, exchange Image.
+- Voice Chatting 
 
 # 👍 Advantages
 - Having Fun with same Game

@@ -76,6 +76,6 @@
 ---
 
 # 👍 Time Schedule
-<img src="https://user-images.githubusercontent.com/32668233/32219290-0bbbce24-be71-11e7-954b-f7d285e18e04.JPG" width="40%">
+<img src="https://user-images.githubusercontent.com/32668233/32219290-0bbbce24-be71-11e7-954b-f7d285e18e04.JPG" width="45%">
        
-<img src="https://user-images.githubusercontent.com/32668233/32219297-100f2bf6-be71-11e7-874c-170f00e80be0.JPG" width="40%">
+<img src="https://user-images.githubusercontent.com/32668233/32219297-100f2bf6-be71-11e7-874c-170f00e80be0.JPG" width="45%">

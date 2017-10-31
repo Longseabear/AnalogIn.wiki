@@ -31,7 +31,8 @@
 
 <img src="https://user-images.githubusercontent.com/32668233/32217902-b7df8452-be6c-11e7-8792-90812ded4261.png" width="10%">
 
-    You can design your own game whatever you like and want to play with multiple users at the same time.
+    You can design your own game, 
+    then you can play with multiple users at the same time.
 
 
 
@@ -66,7 +67,7 @@
 ---
 # 👍 Advantages
 - Having Fun with same Game in our life
-- Users can play a variety of games, applying flexible rule choice by users
+- Users can play a variety of games, applying flexible rule choice by them
 - There are a lot of uses through easier and more intuitive and more convenient making tools. 
 ---
 # 👍 Members 

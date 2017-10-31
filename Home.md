@@ -22,20 +22,20 @@
 
 <img src="https://user-images.githubusercontent.com/32668233/32217897-b4074126-be6c-11e7-91f9-b6e750335b96.png" width="10%">
 
-    The game space is created and up to 4 users can participate.
+    The game space is created and maximum 4 users can participate.
 
 
 
 
-- **Create creative games that users want can be played**
+- **Create creative games that users want to play**
 
 <img src="https://user-images.githubusercontent.com/32668233/32217902-b7df8452-be6c-11e7-8792-90812ded4261.png" width="10%">
 
-    You can design your game as you like and play with multiple users at the same time.
+    You can design your own game whatever you like and want to play with multiple users at the same time.
 
 
 
-- **Major function** 
+- **Major functions** 
 <img src="https://user-images.githubusercontent.com/32668233/32217844-877e8448-be6c-11e7-91dc-d8e2709fa21f.png" width="10%"> 
 
 <img src="https://user-images.githubusercontent.com/32668233/32217880-a979a4e2-be6c-11e7-919f-4a4a8adced20.png" width="6%">
@@ -43,12 +43,12 @@
 
     Insertion/Deletion Blocks 
     Drag & Drop
-    Covering an image on a block
+    Cover an image on a block
 
 - **Notification Window**
 <img src="https://user-images.githubusercontent.com/32668233/32217918-c0fe5fae-be6c-11e7-87ca-d4f1a2b2b730.png" width="10%"> 
 
-    Window for notifying game rules or notifications
+    Notify windows for notifying users of game rules and various notifications
 
 ---
 # 👍 Required Technology
@@ -56,18 +56,18 @@
 > Development of game platform environment using Java Swing.
 
 **2. Turn-Timer Synchronization**
-> Synchronization is an important issue in real-time games. Therefore, we use turn-timer (mainly used in StarCraft) method.
+> Synchronization is an important issue in real-time games. Therefore, we use turn-timer method.(mainly used in StarCraft) 
 
 **3. Using P2P, exchange Image.**
-> The user who enters the room must download the map of the game created by the master. This process consists of p2p.
+> The user who enters the room must download the game map created by the master. This process consists of P2P.
 
 **4. Voice Chatting**
-> We use voice chat technology for more interactive gameplay
+> We use voice chat technology for more interactive and lively play
 ---
 # 👍 Advantages
-- Having Fun with same Game
-- can play applying rule of flexibility by users
-- Through easy, Intuitive making tool There are lots of uses
+- Having Fun with same Game in our life
+- Users can play a variety of games, applying flexible rule choice by users
+- There are a lot of uses through easier and more intuitive and more convenient making tools. 
 ---
 # 👍 Members 
 

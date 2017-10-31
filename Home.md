@@ -38,8 +38,8 @@
 - **Major function** 
 <img src="https://user-images.githubusercontent.com/32668233/32217844-877e8448-be6c-11e7-91dc-d8e2709fa21f.png" width="10%"> 
 
-<img src="https://user-images.githubusercontent.com/32668233/32217880-a979a4e2-be6c-11e7-919f-4a4a8adced20.png" width="4%">
-<img src="https://user-images.githubusercontent.com/32668233/32217906-bb02a934-be6c-11e7-8a27-7a365c9ce632.png" width="4%">
+<img src="https://user-images.githubusercontent.com/32668233/32217880-a979a4e2-be6c-11e7-919f-4a4a8adced20.png" width="6%">
+<img src="https://user-images.githubusercontent.com/32668233/32217906-bb02a934-be6c-11e7-8a27-7a365c9ce632.png" width="6%">
 
     Insertion/Deletion Blocks 
     Drag & Drop

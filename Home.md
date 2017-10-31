@@ -15,10 +15,18 @@
 - To implement analog sensitivity using digital property.
 
 
-# 👍 Key features
-- 
 
-# 👍 Contents
+# 👍 AnaLog-In's Contents
+- Make the game space / participation
+
+- Create creative games that users want can be played
+
+- Major function : 
+ Insertion/Deletion Blocks 
+ Drag & Drop
+ covering an image on a block
+- Notification Window 
+
 
 # 👍 Required Technology
 **1. Application**
@@ -30,8 +38,9 @@
 **3. Using P2P, exchange Image.**
 > The user who enters the room must download the map of the game created by the master. This process consists of p2p.
 
-**4. Voice Chatting **
+**4. Voice Chatting**
 > We use voice chat technology for more interactive gameplay
+
 # 👍 Advantages
 - Having Fun with same Game
 - can play applying rule of flexibility by users

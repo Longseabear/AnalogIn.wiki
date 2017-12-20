@@ -17,7 +17,7 @@ width = "40%">
 <img src = "https://user-images.githubusercontent.com/23074069/34216859-ebaa937e-e5ec-11e7-99f2-bccbba2415b6.png"
 width = "70%"> 
 
-👍 If you click the "Create" Button, then the window is changed to creating tools.
+👍 **If you click the "Create" Button, then the window is changed to creating tools.**
 * There is 'New' Button. Using this button, we can create block and move the block anywhere we want.
 * Click the block that we want to insert the image. We can insert "PNG / JPEG / GIF" image using 'Insert' Button
 * **Static Button** : We can the board make unmovable when playing the game.
@@ -26,11 +26,24 @@ width = "70%">
 * **Save Button** : We can save the map using save button. The map is saved in '.ain' file.
 * **Load Button** : We can load the saved map using load button.
 
-👍 This Screenshot is about image uploading to block that we create. 
+👍 **This Screenshot is about image uploading to block that we create.**
 
 <img src = "https://user-images.githubusercontent.com/23074069/34216949-40c7afa4-e5ed-11e7-9a05-eb7c4c93a19e.JPG"
-width = "90%"> 
+width = "50%"> <img src = "https://user-images.githubusercontent.com/23074069/34218318-37d035d4-e5f1-11e7-8848-65919a497d6b.JPG" width = "40%"> 
 
+# **Participation Mode**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dHHmUF9gs70" frameborder="0" allowfullscreen></iframe>
+👍 **If you click the 'participation' Button, You can enter the waiting room**
+
+<img src = "https://user-images.githubusercontent.com/23074069/34218448-8c83a94e-e5f1-11e7-8443-5144f83b0a90.png" width = "70%">
+
+* There are Lots of Room that other people creates.
+* We can create the room using 'Create' Button. We select the map which was saved when we create room.
+* Or, We enter the room that other players made. 
+* The screenshot is the window that when we double-click the room, then we can see the users that can play with.
+
+### **Then, We can play with map that we created by ourselves.**
+
+<img src = "https://user-images.githubusercontent.com/23074069/34218773-6c88a80a-e5f2-11e7-93fb-a92553170d78.png" width = "80%">
+
 

@@ -22,11 +22,14 @@ width = "70%">
 
 👍 **If you click the "Create" Button, then the window is changed to creating tools.**
 
-     * There is 'New' Button. Using this button, we can create block and move the block anywhere we want.
-     * Click the block that we want to insert the image. We can insert "PNG / JPEG / GIF" image using 'Insert' Button
+     * There is 'New' Button. Using this button, we can create block and 
+     move the block anywhere we want.
+     * Click the block that we want to insert the image. We can insert 
+     "PNG / JPEG / GIF" image using 'Insert' Button
      * Static Button : We can the board make unmovable when playing the game.
      * Visible Button : We can make the block invisible or visible.
-     * Rule Button : We can make the rule of game. When we play the game, the rule is noticed to every players
+     * Rule Button : We can make the rule of game. When we play the game, 
+     the rule is noticed to every players
      * Save Button : We can save the map using save button. The map is saved in '.ain' file.
      * Load Button : We can load the saved map using load button.
 
@@ -42,9 +45,11 @@ width = "50%"> <img src = "https://user-images.githubusercontent.com/23074069/34
 <img src = "https://user-images.githubusercontent.com/23074069/34218448-8c83a94e-e5f1-11e7-8443-5144f83b0a90.png" width = "70%">
 
      * There are Lots of Room that other people creates.
-     * We can create the room using 'Create' Button. We select the map which was saved when we create room.
+     * We can create the room using 'Create' Button. We select the map 
+     which was saved when we create room.
      * Or, We enter the room that other players made. 
-     * The screenshot is the window that when we double-click the room, then we can see the users that can play with.
+     * The screenshot is the window that when we double-click the room, 
+     then we can see the users that can play with.
 
 ### **Then, We can play with map that we created by ourselves.**
 

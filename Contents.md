@@ -44,6 +44,6 @@ width = "50%"> <img src = "https://user-images.githubusercontent.com/23074069/34
 
 ### **Then, We can play with map that we created by ourselves.**
 
-<img src = "https://user-images.githubusercontent.com/23074069/34218773-6c88a80a-e5f2-11e7-93fb-a92553170d78.png" width = "80%">
+<img src = "https://user-images.githubusercontent.com/23074069/34218773-6c88a80a-e5f2-11e7-93fb-a92553170d78.png" width = "100%">
 
 

@@ -46,4 +46,7 @@ width = "50%"> <img src = "https://user-images.githubusercontent.com/23074069/34
 
 <img src = "https://user-images.githubusercontent.com/23074069/34218773-6c88a80a-e5f2-11e7-93fb-a92553170d78.png" width = "100%">
 
+👍 **We can play the chess or Baduk using P2P Network. We can use voice chatting when we want to chat each other.**
+
+<img src = "https://user-images.githubusercontent.com/23074069/34218957-13371830-e5f3-11e7-8671-4b1f2143584e.png" width = "80%">
 
